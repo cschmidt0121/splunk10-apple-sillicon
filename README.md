@@ -5,7 +5,7 @@ It makes the following changes:
 
 * Forces Splunk to use Mongo 4.2
 * Replaces the default symlink with a link to a a passthrough script that filters out incompatible parameters (ocspEnabled & minSnapshotHistoryWindowInSeconds)
-* Installs net-snmp libraries and, since Redhat 8 ships the wrong version, symlinks them to the expected one. 
+* Installs net-snmp libraries and, since Redhat 8 ships a newer version, symlinks them to the expected one. 
 * Uses linux/amd64 platform to ensure compatibility with Apple Silicon via Rosetta
 
 These are obviously some pretty reckless changes so use this at your own risk. It's good enough to bring up the KV store and store/retrieve values, so good enough for my app-testing needs. 
